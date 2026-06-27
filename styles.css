@@ -1,0 +1,106 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #000000, #1e3357);
+    color: #ffffff;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Input */
+#movieInput {
+    width: 280px;
+    max-width: 90%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #0d2361;
+    font-size: 16px;
+    outline: none;
+    background: #0f172a;
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+#movieInput::placeholder {
+    color: #94a3b8;
+}
+
+#movieInput:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 8px rgba(59, 130, 246, 0.6);
+}
+
+/* Button */
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #1d4ed8;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+    margin-left: 8px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+/* Title */
+#title {
+    margin-top: 25px;
+    font-size: 26px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+/* Year */
+#year {
+    font-size: 14px;
+    color: #cbd5f5;
+    margin-bottom: 15px;
+}
+
+/* Poster */
+#poster {
+    width: 220px;
+    max-width: 80%;
+    border-radius: 10px;
+    margin: 15px auto;
+    display: block;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+/* Plot */
+#plot {
+    max-width: 600px;
+    margin: 15px auto;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #e5e7eb;
+    background: rgba(15, 23, 42, 0.85);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    #movieInput {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    button {
+        width: 100%;
+        margin-left: 0;
+    }
+}
